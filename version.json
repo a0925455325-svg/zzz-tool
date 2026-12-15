@@ -1,9 +1,9 @@
 {
-  "appVersion": "1.3.0",
+  "appVersion": "1.4.1",
   "dataVersion": "2026.12.15",
   "minAppVersion": "1.0.0",
-  "sizeKB": 12.3,
-  "sha256": "3b3b3352e083fc67fa9c753529c60777dcc29b7ee5a4595e3341187f4c88b8dd",
-  "publishedAt": "2026-12-15T18:16:00+08:00",
-  "notes": "混合式自動更新"
+  "sizeKB": 20.5,
+  "sha256": "423e63865a7b9bf17536991441d0ece502870cc40ff572a8363901c7c90e17fa",
+  "publishedAt": "2026-12-15T18:34:00+08:00",
+  "notes": "修復自動更新：SW 網路優先、版本比對、兌換碼合併保留已兌換、data.json SHA-256 驗證"
 }
