@@ -5,6 +5,36 @@
       "code": "RETURN2ZZZ",
       "reward": "菲林 60、丁尼 6,666",
       "used": false
+    },
+    {
+      "code": "ZENLESSGIFT",
+      "reward": "菲林 50、調查員記錄 2、音擎能源模組 3、邦布演算法模組 1",
+      "used": false
+    },
+    {
+      "code": "ZZZ34SUNBRINGER",
+      "reward": "菲林 60、丁尼 6,666",
+      "used": false
+    },
+    {
+      "code": "INKSHIFT34",
+      "reward": "菲林 20、丁尼 2,222",
+      "used": false
+    },
+    {
+      "code": "HOLLOWRUN34",
+      "reward": "菲林 20、丁尼 2,222",
+      "used": false
+    },
+    {
+      "code": "LEVELUP34",
+      "reward": "菲林 20、丁尼 2,222",
+      "used": false
+    },
+    {
+      "code": "ZZZHSRCOLLAB",
+      "reward": "菲林 50",
+      "used": false
     }
   ]
 }
