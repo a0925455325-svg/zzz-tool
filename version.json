@@ -1,10 +1,10 @@
 {
-  "appVersion": "1.5.1",
+  "appVersion": "1.6.0",
   "dataVersion": "2026.12.15",
   "minAppVersion": "1.0.0",
-  "sizeKB": 14.6,
+  "sizeKB": 15.8,
   "sha256": "423e63865a7b9bf17536991441d0ece502870cc40ff572a8363901c7c90e17fa",
-  "appSha256": "c6395c94a38293f112ad4214e71b31486da4232f3026efddebe70bf18aa34202",
-  "publishedAt": "2026-12-15T19:39:27+08:00",
-  "notes": "修復檢查更新 SHA 對象（改驗 data.json）、筆記納入匯出備份、SW 快取升版"
+  "appSha256": "34ed5d3e984a93ed0ed93b8a9cd4695c68f20942972fcf95606022da46d46938",
+  "publishedAt": "2026-12-16T20:18:06+08:00",
+  "notes": "A查詢效率型：補齊18名代理人屬性定位，新增屬性/定位篩選"
 }
